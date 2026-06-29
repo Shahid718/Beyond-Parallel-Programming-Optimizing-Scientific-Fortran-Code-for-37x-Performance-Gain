@@ -1,0 +1,75 @@
+main.f90:65:8: missed: couldn't vectorize loop
+main.f90:66:55: missed: statement clobbers memory: _gfortran_st_write (&dt_parm.24);
+main.f90:43:23: missed: couldn't vectorize loop
+main.f90:43:23: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+main.f90:52:47: missed: couldn't vectorize loop
+main.f90:52:47: missed: not vectorized: complicated access pattern.
+main.f90:52:47: optimized: loop vectorized using 32 byte vectors
+main.f90:51:44: missed: couldn't vectorize loop
+main.f90:51:44: missed: not vectorized: complicated access pattern.
+main.f90:51:44: optimized: loop vectorized using 32 byte vectors
+main.f90:48:51: missed: couldn't vectorize loop
+main.f90:48:51: missed: not vectorized: complicated access pattern.
+main.f90:48:51: optimized: loop vectorized using 32 byte vectors
+main.f90:83:11: missed: couldn't vectorize loop
+main.f90:83:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+main.f90:84:14: missed: couldn't vectorize loop
+main.f90:97:57: missed: not vectorized: no vectype for stmt: _620 = MEM[(real(kind=8)[16384] *)&dummy_con][_621];
+main.f90:84:14: missed: couldn't vectorize loop
+main.f90:97:57: missed: not vectorized: no vectype for stmt: _663 = MEM[(real(kind=8)[16384] *)&dummy_con][_664];
+main.f90:84:14: missed: couldn't vectorize loop
+main.f90:97:57: missed: not vectorized: no vectype for stmt: _281 = MEM[(real(kind=8)[16384] *)&dummy_con][_280];
+main.f90:47:52: missed: couldn't vectorize loop
+main.f90:47:52: missed: not vectorized: complicated access pattern.
+main.f90:47:52: optimized: loop vectorized using 32 byte vectors
+main.f90:83:11: missed: couldn't vectorize loop
+main.f90:83:11: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+main.f90:84:14: missed: couldn't vectorize loop
+main.f90:97:57: missed: not vectorized: no vectype for stmt: _707 = MEM[(real(kind=8)[16384] *)&con][_708];
+main.f90:84:14: missed: couldn't vectorize loop
+main.f90:97:57: missed: not vectorized: no vectype for stmt: _763 = MEM[(real(kind=8)[16384] *)&con][_764];
+main.f90:84:14: missed: couldn't vectorize loop
+main.f90:97:57: missed: not vectorized: no vectype for stmt: _222 = MEM[(real(kind=8)[16384] *)&con][_221];
+main.f90:46:37: missed: couldn't vectorize loop
+main.f90:46:37: missed: not vectorized: complicated access pattern.
+main.f90:46:37: optimized: loop vectorized using 32 byte vectors
+main.f90:37:30: missed: couldn't vectorize loop
+main.f90:37:30: missed: not vectorized: complicated access pattern.
+main.f90:37:30: optimized: loop vectorized using 32 byte vectors
+main.f90:18:18: note: vectorized 6 loops in function.
+main.f90:18:18: missed: splitting region at dont-vectorize loop 27 entry at bb166
+main.f90:35:25: missed: statement clobbers memory: _gfortran_cpu_time_8 (&start);
+main.f90:36:26: missed: statement clobbers memory: _gfortran_arandom_r8 (&parm.4);
+main.f90:48:51: missed: statement clobbers memory: _126 = __builtin_malloc (131072);
+main.f90:48:51: missed: statement clobbers memory: __builtin_free (_126);
+main.f90:36:26: note: Basic block will be vectorized using SLP
+main.f90:36:26: optimized: basic block part vectorized using 2 byte vectors
+main.f90:36:26: optimized: basic block part vectorized using 32 byte vectors
+main.f90:36:26: optimized: basic block part vectorized using 16 byte vectors
+main.f90:36:26: missed: splitting region at loop 26 exit at bb258
+main.f90:51:44: missed: splitting region at dont-vectorize loop 24 entry at bb149
+main.f90:51:44: missed: splitting region at loop 23 exit at bb255
+main.f90:52:47: missed: splitting region at loop 3 exit at bb47
+main.f90:55:26: missed: statement clobbers memory: _gfortran_cpu_time_8 (&finish);
+main.f90:61:44: missed: statement clobbers memory: _gfortran_st_write (&dt_parm.21);
+main.f90:61:44: missed: statement clobbers memory: _gfortran_transfer_character_write (&dt_parm.21, &"---------------------------------"[1]{lb: 1 sz: 1}, 33);
+main.f90:61:44: missed: statement clobbers memory: _gfortran_st_write_done (&dt_parm.21);
+main.f90:62:65: missed: statement clobbers memory: _gfortran_st_write (&dt_parm.22);
+main.f90:62:65: missed: statement clobbers memory: _gfortran_transfer_real_write (&dt_parm.22, &D.4805, 8);
+main.f90:62:65: missed: statement clobbers memory: _gfortran_st_write_done (&dt_parm.22);
+main.f90:64:29: missed: statement clobbers memory: _gfortran_st_open (&open_parm.23);
+main.f90:66:55: missed: statement clobbers memory: _gfortran_st_write (&dt_parm.24);
+main.f90:66:43: missed: statement clobbers memory: _gfortran_transfer_array_write (&dt_parm.24, &parm.25, 8, 0);
+main.f90:66:55: missed: statement clobbers memory: _gfortran_st_write_done (&dt_parm.24);
+main.f90:68:12: missed: statement clobbers memory: _gfortran_st_close (&close_parm.26);
+main.f90:68:12: note: Basic block will be vectorized using SLP
+main.f90:61:44: optimized: basic block part vectorized using 8 byte vectors
+main.f90:62:65: optimized: basic block part vectorized using 8 byte vectors
+main.f90:64:29: optimized: basic block part vectorized using 8 byte vectors
+main.f90:66:55: optimized: basic block part vectorized using 8 byte vectors
+main.f90:66:43: optimized: basic block part vectorized using 2 byte vectors
+main.f90:66:43: optimized: basic block part vectorized using 32 byte vectors
+main.f90:68:12: optimized: basic block part vectorized using 8 byte vectors
+main.f90:68:12: missed: statement clobbers memory: _gfortran_set_args (argc_2(D), argv_3(D));
+main.f90:68:12: missed: statement clobbers memory: _gfortran_set_options (7, &options.27[0]);
+main.f90:68:12: missed: statement clobbers memory: fd_ch_test ();
